@@ -83,7 +83,7 @@ Incluir Itens no carrinho e opções serem dispostas corretamente
 - Aparecer o texto acima dos produtos com o Texto "Product sucessfully added to your cart" com a opção "VIEW CART"
 
 **Status:**  
-- Aprovado
+- Rejeitado
 
 **Observação**  
 - Este teste deve servir para todos itens do carrinho, excessoes, resultados obtidos e Bugs serão tratados a parte
