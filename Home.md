@@ -1,1 +1,1 @@
-Welcome to the Academy-Bugs wiki!
+Projeto destinado para portfolio e utilização como padrão baseado no CTFL e revisão de IA para fins acadêmicos.
