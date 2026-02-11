@@ -38,6 +38,7 @@ Aberto
 
 **Evidências:**  
 - Screenshot: `ViewPage10or50.png`
+<img width="1922" height="977" alt="ViewPage10or50" src="https://github.com/user-attachments/assets/dff242bd-4c1b-435c-935f-8b9e0ef62ecb" />
 
 
 **Caso de Teste Relacionado:**  
