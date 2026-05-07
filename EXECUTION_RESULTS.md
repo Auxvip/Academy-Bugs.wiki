@@ -1,3 +1,4 @@
+***
 ### Execução – TC-001 – Aplicar View 10 ou 50 itens
 
 **Data da Execução:**  
@@ -29,7 +30,7 @@ Guilherme
 **Defeito Relacionado:**  
 - BUG-001 
 
---
+***
 
 ### Execução – TC-002 – Opção "DropDown" Sorting
 
@@ -59,7 +60,7 @@ Guilherme
 **Evidências:**  
 - Screenshot: `DropDownSorting.png`
 
---
+***
 
 ### Execução – TC-003 – Incluir item no carrinho "DNK Yellow Shoes"
 
@@ -93,7 +94,7 @@ Item testado DNK Yellow Shoes
 **Evidências:**  
 - Screenshot: `DNK Yellow Shoes ADD TO CART.png`
 
---
+***
 
 ### Execução – TC-003 – Incluir item no carrinho "DARK GREY JEANS"
 
@@ -127,7 +128,7 @@ Item testado DARK GREY JEANS
 **Evidências:**  
 - Screenshot: `DARK GREY JEANS ADD TO CART.png`
 
---
+***
 
 ### Execução – TC-003 – Incluir item no carrinho "FLAMINGO TSHIRT"
 
@@ -161,7 +162,7 @@ Item testado FLAMINGO TSHIRT
 **Evidências:**  
 - Screenshot: `FLAMINGO TSHIRT ADD TO CART.png`
 
---
+***
 
 ### Execução – TC-003 – Incluir item no carrinho "DARK BLUE DENIN JEANS"
 
@@ -200,4 +201,4 @@ BUG-002
 `DARK BLUE DENIN JEANS BUG.png`
 `DARK BLUE DENIN JEANS LOGIN BUG.png`
 
---
+***
