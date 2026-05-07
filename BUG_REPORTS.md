@@ -1,3 +1,4 @@
+***
 ### BUG-001 – Crash ao clicar no seletor "10" ou "50" da opção View
 
 **Resumo:**  
@@ -43,7 +44,7 @@ Aberto
 **Caso de Teste Relacionado:**  
 TC-001
 
---
+***
 
 ### BUG-002 – Incluir item no carrinho "DARK BLUE DENIN JEANS" redireciona para tela de login
 
@@ -91,5 +92,5 @@ Aberto
 **Caso de Teste Relacionado:**  
 TC-003
 
---
+***
 
