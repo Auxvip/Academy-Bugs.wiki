@@ -1,3 +1,6 @@
+
+***
+
 ### TC-001 – Aplicar View 10 ou 50 itens
 
 **Objetivo:**  
@@ -29,7 +32,7 @@ REPROVADO
 Bug reportado – BUG-001
 
 
---
+***
 
 ### TC-002 – Opção "DropDown" Sorting
 
@@ -57,7 +60,7 @@ Validar Opção "DropDown" Sorting se todas opções aparecem e se organizam con
 **Observações:**  
 - Todas opções de ordenação estão com o resultado obtido
 
---
+***
 
 ### TC-003 – Incluir Itens no carrinho
 
@@ -88,7 +91,7 @@ Incluir Itens no carrinho e opções serem dispostas corretamente
 **Observação**  
 - Este teste deve servir para todos itens do carrinho, excessoes, resultados obtidos e Bugs serão tratados a parte
 
---
+***
 
 ### TC-004 – Título do Caso de Teste
 
@@ -125,7 +128,7 @@ Descrever de forma clara o que será validado.
 **Observações:**  
 - Campo para comentários adicionais ou evidências
 
---
+***
 
 ### TC-999 – Título do Caso de Teste
 
